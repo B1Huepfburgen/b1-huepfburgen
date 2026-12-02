@@ -426,7 +426,10 @@ a:focus-visible{outline:3px solid rgba(255,111,0,.42);outline-offset:3px}
   }
 }
 </style>
-<style>.new-photo{background:#fff;aspect-ratio:3/2;max-width:900px}.new-photo img{width:100%;height:100%;object-fit:contain;display:block}.render-note{color:var(--muted);font-size:14px;margin-bottom:12px}</style><style>@media(max-width:760px){.detail-grid,.notice-grid,.price-cards{grid-template-columns:1fr!important}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.gallery{grid-template-columns:1fr}}</style></head>
+<style>.new-photo{background:#fff;aspect-ratio:3/2;max-width:900px}.new-photo img{width:100%;height:100%;object-fit:contain;display:block}.render-note{color:var(--muted);font-size:14px;margin-bottom:12px}</style><style>@media(max-width:760px){.detail-grid,.notice-grid,.price-cards{grid-template-columns:1fr!important}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.gallery{grid-template-columns:1fr}}</style><style>
+.video-pending{display:grid;place-items:center;background:linear-gradient(135deg,#061f4f,#163b70);color:white}.video-pending .video-placeholder{text-align:center;padding:20px}.video-placeholder svg{display:block;margin:0 auto 12px}.video-pending video{position:absolute;inset:0}.video-pending [hidden]{display:none!important}.gallery-item[hidden],.future-gallery[hidden]{display:none!important}
+</style>
+</head>
 <body>
 <div class="ticker"><div class="ticker-track"><span class="ticker-sequence">
 <span>B1 HÜPFBURGEN</span>
@@ -458,7 +461,7 @@ a:focus-visible{outline:3px solid rgba(255,111,0,.42);outline-offset:3px}
 <main>
 <section class="detail-hero">
 <div class="wrap">
-<div class="video-wrap new-photo"><img alt="Astronaut Hüpfburg" src="astronaut-startseite.png"/></div>
+<div class="video-wrap video-pending"><div class="video-placeholder"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="#ff9b24" stroke-width="3"/><path d="M26 19L46 32L26 45Z" fill="white"/></svg><strong>Video folgt in Kürze</strong></div><video hidden autoplay loop muted playsinline preload="metadata" aria-label="Astronaut Video" src="astronaut-video.mp4"></video></div>
 <div class="hero-copy"><p class="render-note">Designvisualisierung – Produktfotos folgen.</p>
 <div class="kicker">Unsere Hüpfburgen</div>
 <h1>Astronaut Hüpfburg</h1>
@@ -468,6 +471,7 @@ a:focus-visible{outline:3px solid rgba(255,111,0,.42);outline-offset:3px}
 </div>
 </section>
 
+<section class="future-gallery" id="bilder"><div class="wrap"><div class="section-title"><h2>Bildergalerie</h2></div><div class="gallery"><a class="gallery-item" href="astronaut-startseite.png"><img src="astronaut-startseite.png" alt="Astronaut – Übersicht"></a></div></div></section>
 <section id="daten">
 <div class="wrap detail-grid">
 <div class="card block description">
@@ -561,4 +565,7 @@ a:focus-visible{outline:3px solid rgba(255,111,0,.42);outline-offset:3px}
 <div class="love"><b>♥</b> Mit Leidenschaft für unvergessliche Kinderfeste.</div>
 <div class="legal-links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a></div>
 </div></footer>
+<script>
+(()=>{const v=document.querySelector('.video-pending video');const placeholder=document.querySelector('.video-placeholder');v.addEventListener('loadeddata',()=>{v.hidden=false;placeholder.hidden=true;v.play().catch(()=>{});});v.addEventListener('error',()=>{v.hidden=true;placeholder.hidden=false;});if(v.readyState>=2){v.hidden=false;placeholder.hidden=true;}const gallery=document.querySelector('.future-gallery .gallery');for(let i=1;i<=20;i++){const n=String(i).padStart(2,'0');const src='astronaut-'+n+'.jpg';const a=document.createElement('a');a.className='gallery-item';a.href=src;a.hidden=true;const img=new Image();img.alt='Astronaut – Bild '+i;img.onload=()=>{a.hidden=false;};img.onerror=()=>a.remove();a.append(img);gallery.append(a);img.src=src;}})();
+</script>
 </body></html>
