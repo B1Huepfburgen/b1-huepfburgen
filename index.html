@@ -709,7 +709,7 @@ footer{margin-top:0}
 /* Dezenter Willkommensbogen in der B1-Hausschrift */
 .hero .hero-arch{width:min(540px,100%);margin:0 auto 4px!important;line-height:0!important}
 .hero-arch svg{display:block;width:100%;height:auto;overflow:visible}
-.hero-arch .welcome-text{font-family:Arial,Helvetica,sans-serif;font-size:32px;font-weight:700;letter-spacing:1px;fill:var(--blue)}
+.hero-arch .welcome-text{font-family:Arial,Helvetica,sans-serif;font-size:26px;font-weight:700;letter-spacing:0;fill:var(--blue)}
 .hero .logo{position:relative;z-index:1}
 @media(max-width:700px){.hero .hero-arch{margin:0 auto 2px!important}}
 @media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}
@@ -724,7 +724,7 @@ footer{margin-top:0}
 .hero .b1-maskottchen{display:block;width:100%;max-width:220px;height:auto;max-height:340px;object-fit:contain;filter:drop-shadow(0 8px 8px rgba(0,0,0,.18));justify-self:center;}
 @media(max-width:1100px){.hero .b1-hero-stage{grid-template-columns:minmax(0,1fr) minmax(0,3fr) minmax(0,1fr)}}
 @media(max-width:700px){.hero .b1-hero-stage{grid-template-columns:minmax(0,1fr) minmax(0,2.7fr) minmax(0,1fr);gap:5px}.hero .b1-maskottchen{max-height:150px}.hero .logo img{width:100%!important}.hero{padding:24px 8px!important}}
-</style></head>
+</style><style>.hero .hero-arch{min-width:0!important;max-width:100%!important}.hero-arch svg{overflow:visible!important}@media(max-width:700px){.hero .hero-arch{width:100%!important}.hero-arch .welcome-text{font-size:25px!important}}</style></head>
 <body>
 <div class="ticker"><div class="ticker-track"><span class="ticker-sequence">
 <span>B1 HÜPFBURGEN</span>
@@ -750,8 +750,8 @@ footer{margin-top:0}
 <div class="wrap b1-hero-stage"><img class="b1-maskottchen b1-maskottchen-links" src="eisverkaeufer.png" alt="B1 Eisverkäufer" loading="eager"><div class="b1-hero-center">
 <div aria-label="Willkommen bei B1 Hüpfburgen" aria-level="1" class="hero-welcome hero-arch" role="heading">
 <svg aria-hidden="true" viewBox="0 0 540 82" xmlns="http://www.w3.org/2000/svg">
-<defs><path d="M 12,65 Q 270,8 528,65" id="b1-welcome-arc"/></defs>
-<text class="welcome-text" text-anchor="middle"><textPath href="#b1-welcome-arc" startOffset="50%" textLength="490" lengthAdjust="spacingAndGlyphs">Willkommen bei B1 Hüpfburgen</textPath></text>
+<defs><path d="M 5,65 Q 270,8 535,65" id="b1-welcome-arc"/></defs>
+<text class="welcome-text" text-anchor="middle"><textPath href="#b1-welcome-arc" startOffset="50%" textLength="430" lengthAdjust="spacingAndGlyphs">Willkommen bei B1 Hüpfburgen</textPath></text>
 </svg>
 </div>
 <div class="logo"><img alt="B1 Hüpfburgen Logo" src="b1-logo-transparent.png"/></div>
@@ -782,7 +782,7 @@ footer{margin-top:0}
 </div>
 </div>
 </section>
-<section id="mietzubehoer"><div class="wrap"><div class="card block" style="margin-top:24px;padding:24px;text-align:center"><h3>Optionales Mietzubehör</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:16px;align-items:stretch"><div style="border:1px solid rgba(6,31,79,.16);border-radius:14px;padding:18px;display:flex;flex-direction:column"><p><strong>Kabeltrommel – 25 Meter</strong></p><p>Für eine flexible Stromversorgung deiner Hüpfburg bieten wir dir auf Wunsch eine 25 Meter lange Kabeltrommel an.</p><p style="margin-top:auto;font-size:24px;font-weight:900;color:var(--orange)">10 € pro Kabeltrommel</p></div><div style="border:1px solid rgba(6,31,79,.16);border-radius:14px;padding:18px;display:flex;flex-direction:column"><p><strong>Transportanhänger – Einfach anhängen und losfahren!</strong></p><p>Mit unserem 750-kg-Anhänger kannst du deine gemietete Hüpfburg bequem selbst transportieren. Dank des zulässigen Gesamtgewichts von 750 kg reicht ein normaler Pkw-Führerschein der Klasse B aus. Du benötigst lediglich ein geeignetes Zugfahrzeug mit Anhängerkupplung.</p><p>Nur in Verbindung mit einer Hüpfburgenbuchung und nach Verfügbarkeit.</p><p style="margin-top:auto;font-size:24px;font-weight:900;color:var(--orange)">20 € für die gesamte Mietdauer</p></div></div></div></div></section>
+<section id="mietzubehoer"><div class="wrap"><div class="card block" style="margin-top:24px;padding:24px;text-align:center"><h3>Optionales Mietzubehör</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:16px;align-items:stretch"><div style="border:1px solid rgba(6,31,79,.16);border-radius:14px;padding:18px;display:flex;flex-direction:column"><img src="kabeltrommel.jpg" alt="Kabeltrommel – 25 Meter" loading="lazy" style="width:100%;height:190px;object-fit:contain;background:#f7f7f7;border-radius:10px"><p><strong>Kabeltrommel – 25 Meter</strong></p><p>Für eine flexible Stromversorgung deiner Hüpfburg bieten wir dir auf Wunsch eine 25 Meter lange Kabeltrommel an.</p><p style="margin-top:auto;font-size:24px;font-weight:900;color:var(--orange)">10 € pro Kabeltrommel</p></div><div style="border:1px solid rgba(6,31,79,.16);border-radius:14px;padding:18px;display:flex;flex-direction:column"><img src="transportanhaenger.jpg" alt="Transportanhänger – Einfach anhängen und losfahren!" loading="lazy" style="width:100%;height:190px;object-fit:contain;background:#f7f7f7;border-radius:10px"><p><strong>Transportanhänger – Einfach anhängen und losfahren!</strong></p><p>Mit unserem 750-kg-Anhänger kannst du deine gemietete Hüpfburg bequem selbst transportieren. Dank des zulässigen Gesamtgewichts von 750 kg reicht ein normaler Pkw-Führerschein der Klasse B aus. Du benötigst lediglich ein geeignetes Zugfahrzeug mit Anhängerkupplung.</p><p>Nur in Verbindung mit einer Hüpfburgenbuchung und nach Verfügbarkeit.</p><p style="margin-top:auto;font-size:24px;font-weight:900;color:var(--orange)">20 € für die gesamte Mietdauer</p></div></div></div></div></section>
 <section id="lieferung"><div class="wrap info-grid">
 <div class="card block"><h3>Warum B1 Hüpfburgen?</h3><ul class="checklist">
 <li><span class="check">✓</span>DIN EN zertifiziert</li>
